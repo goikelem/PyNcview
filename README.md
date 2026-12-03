@@ -45,7 +45,6 @@ PyNcview Pro opens model and observation files in one click, lets you flip throu
 git clone https://github.com/goikelem/PyNcview.git
 cd PyNcview
 sudo ./install.sh          # Linux (Windows: see below)
-pyncview my_output.nc
 ```
 
 Details for every platform and installation style follow.
