@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=PyNcview Pro
+GenericName=NetCDF / GRIB / Zarr viewer
+Comment=Interactive quick-look viewer for NetCDF, GRIB and Zarr data
+Exec=pyncview %F
+Icon=applications-science
+Terminal=false
+Categories=Science;Education;DataVisualization;
+MimeType=application/x-netcdf;application/x-hdf5;
+Keywords=netcdf;grib;zarr;wrf;weather;climate;
